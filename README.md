@@ -11,37 +11,49 @@ To create the solid model from given drawing and section the solid model
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198826239-a3d6ffd5-d409-46b0-ba88-3312e89e9834.png)
+    1. Open Autodesk Fusion 360 and start a new design in Part Design mode. The
+       document units are m and kg, so all sketch values are in these units. Note the main
+       sizes of the given wine glass profile: stem height 1.501, stem width 0.123, base
+       366, bowl Ø2.113 and wall thickness 0.148.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+    2. Select the front (XY) plane and start a new sketch. Draw a vertical line from the origin
+       along the centre line and dimension it 1.501 for the stem. Draw a Ø2.113 circle so
+       that its bottom touches the top end of the line.
 
-![image](https://user-images.githubusercontent.com/113594316/198826244-f377f387-16af-4f89-a57d-1808083ce178.png)
+    3. Draw a second circle with the same centre, 0.148 bigger on the outside, for the glass
+       wall thickness. Then draw a horizontal line from the origin to the left and dimension it 
 
-5.	Use inspect feature to measure the dimensions of sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826250-0e2f4985-18d7-4a07-8b1e-9c9fab11ea41.png)
+<img width="896" height="331" alt="Screenshot 2026-12-02 152231" src="https://github.com/user-attachments/assets/dabfd6f6-05c0-4bfe-a695-1fc1f0ac6f3f" />
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198826257-ccfcfd0c-040a-459e-bb9f-93c375f9177f.png)
 
-7.Use extrude option to convert 3D model from sketch
+     4. Draw one more vertical line 0.123 away from the centre line for the stem width, and
+        join the end of the base line to the stem with a slanted line so the base looks like a
+        thin cone.
 
-![image](https://user-images.githubusercontent.com/113594316/198826270-d55912b8-0a02-4b36-acb2-02e9b4b328fd.png)
+     5. Use the Trim tool to remove the extra pieces of the two circles, leaving only the lower
+        left quarter of each. This is the curved bowl wall.
 
- 8.Use revolve option to convert 2D to 3D.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198826282-7a4844a8-0cb2-4573-8940-9a60356b7d04.png)
+<img width="895" height="330" alt="Screenshot 2026-12-02 152354" src="https://github.com/user-attachments/assets/e49ecba5-15a8-4702-bafb-af52f88b8c06" />
 
-## INPUT:
+      6. Check that the outline is fully closed (Fusion shades a closed profile light blue) and
+         click Finish Sketch. Go to Create > Revolve, select the closed profile, pick the vertical
+         centre line as the axis, keep 360 deg and click OK to form the wine glass.
 
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+   <img width="775" height="573" alt="Screenshot 2026-12-02 152630" src="https://github.com/user-attachments/assets/f4aec819-c4bd-4938-8812-c11b66a1825c" />
+
+      7. Create a drawing from the finished design. Place the front, side, top and isometric
+         views, turn on the hidden lines, add the main dimensions (2732, Ø2409 and 2557.5)
+         and fill in the title block. Rotate the model once to check it from all sides, then save
+         the design and the drawing.
 
 ## OUTPUT:
+
+<img width="741" height="682" alt="Screenshot 2026-12-02 150830" src="https://github.com/user-attachments/assets/a587dc9b-9e26-42bd-9d14-d3a7e95d172f" />
+
+<img width="946" height="685" alt="Screenshot 2026-12-02 151530" src="https://github.com/user-attachments/assets/d221b101-ceaa-40dd-b011-2a04bfbd8896" />
 
 
 ## RESULT:
